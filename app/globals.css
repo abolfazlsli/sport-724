@@ -1,26 +1,107 @@
 @import "tailwindcss";
 
+/* Light Theme (default) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Backgrounds */
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-secondary: #f1f5f9;
+  --bg-elevated: #ffffff;
+  
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-disabled: #94a3b8;
+  
+  /* Buttons & Actions */
+  --btn-primary-bg: #3b82f6;
+  --btn-primary-hover: #2563eb;
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #f1f5f9;
+  --btn-secondary-hover: #e2e8f0;
+  --btn-secondary-text: #1e293b;
+  --btn-outline-border: #cbd5e1;
+  --btn-outline-text: #334155;
+  
+  /* Links */
+  --link-color: #3b82f6;
+  --link-hover: #1d4ed8;
+  
+  /* Borders & Dividers */
+  --border-light: #e2e8f0;
+  --border-medium: #cbd5e1;
+  
+  /* E‑commerce specific */
+  --accent-primary: #3b82f6;      /* add to cart, featured */
+  --accent-success: #10b981;      /* in stock, order success */
+  --accent-warning: #f59e0b;      /* low stock, sale */
+  --accent-error: #ef4444;        /* out of stock, error */
+  --accent-discount: #ec4899;     /* discount badge */
+  --rating-star: #fbbf24;         /* star rating */
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  
+  /* Product card */
+  --card-radius: 1rem;
+  --card-border: 1px solid var(--border-light);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Dark Theme */
+.dark {
+  --bg-page: #020617;
+  --bg-surface: #0f172a;
+  --bg-surface-secondary: #1e293b;
+  --bg-elevated: #1e293b;
+  
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-disabled: #475569;
+  
+  --btn-primary-bg: #3b82f6;
+  --btn-primary-hover: #60a5fa;
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #1e293b;
+  --btn-secondary-hover: #334155;
+  --btn-secondary-text: #e2e8f0;
+  --btn-outline-border: #334155;
+  --btn-outline-text: #cbd5e1;
+  
+  --link-color: #60a5fa;
+  --link-hover: #93c5fd;
+  
+  --border-light: #1e293b;
+  --border-medium: #334155;
+  
+  --accent-primary: #60a5fa;
+  --accent-success: #34d399;
+  --accent-warning: #fbbf24;
+  --accent-error: #f87171;
+  --accent-discount: #f472b6;
+  --rating-star: #fbbf24;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+  
+  --card-border: 1px solid var(--border-light);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@font-face {
+  font-family: "NumFont";
+  src: url("../public/fonts/Lahzeh-FaNum-Regular.woff");
 }
 
 body {
   background: var(--background);
+  transition-duration: 0.03s;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+* {
+  /* transition-duration: 0.03s; */
+  font-family: "NumFont" , sans-serif !important;
 }
